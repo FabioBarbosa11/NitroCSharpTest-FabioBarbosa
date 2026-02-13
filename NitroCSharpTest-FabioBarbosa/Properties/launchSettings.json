@@ -1,0 +1,12 @@
+{
+  "profiles": {
+    "WSL": {
+      "commandName": "WSL2",
+      "distributionName": ""
+    },
+    "File test.txt": {
+      "commandName": "Project",
+      "commandLineArgs": "C:\\source\\NitroCSharpTest-FabioBarbosa\\Inputs\\valid-test.txt"
+    }
+  }
+}

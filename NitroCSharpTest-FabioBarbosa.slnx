@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".gitignore" />
+    <File Path="README.txt" />
+  </Folder>
+  <Project Path="NitroCSharpTest-FabioBarbosa.UnitTests/NitroCSharpTest-FabioBarbosa.UnitTests.csproj" Id="9ce6e048-ee96-4b59-946f-401c78f148ce" />
+  <Project Path="NitroCSharpTest-FabioBarbosa/NitroCSharpTest-FabioBarbosa.csproj" />
+</Solution>
